@@ -53,16 +53,6 @@ The model rarely flags a real message as spam, but it misses about a quarter of 
 
 Python, pandas, scikit-learn, matplotlib, Jupyter Notebook
 
-## How to Run
-
-```bash
-git clone <your-repo-link>
-cd <your-repo-folder>
-pip install pandas scikit-learn matplotlib ipykernel
-```
-
-Place `spam.csv` in the project folder, open `demo.ipynb` and run all cells.
-
 ## Future Improvements
 
 - Tune the Naive Bayes smoothing parameter to improve recall
