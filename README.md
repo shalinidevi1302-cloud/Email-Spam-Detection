@@ -1,4 +1,4 @@
-# 📧 Email / SMS Spam Detection
+#  Email / SMS Spam Detection
 
 A machine learning project that classifies text messages as **spam** or **ham** (not spam) using TF-IDF and Naive Bayes.
 
